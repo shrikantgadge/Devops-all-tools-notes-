@@ -1,6 +1,6 @@
-Shell-Scripting
+# Shell-Scripting
 
-#Day01
+# Day01
 ---- hello.sh -----
 
 #!/bin/bash
@@ -13,7 +13,7 @@ echo " shrikant: this is my frist shell scripting "
 
 echo " shrikant: thx , for the sapot "
 
-#Day02
+# Day02
 --- check_if_else.sh ----
 
 #!/bin/bash 
@@ -110,7 +110,7 @@ do
         num=$((num+2)) 
 done
 
-#Day03
+# Day03
 
 ---- deploy_django_app.sh --- 
 
@@ -183,5 +183,5 @@ fi
 
 echo "this should not work beacuse the code is interrupted"
 
-#Day04
+# Day04
 
