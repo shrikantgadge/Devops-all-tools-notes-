@@ -4,7 +4,7 @@ Devops all toopls notes in one repo
 # Shell-scripting
 
 # Day01
----- hello.sh -----
+#---- hello.sh -----
 
 #!/bin/bash
 
@@ -17,7 +17,7 @@ echo " shrikant: this is my frist shell scripting "
 echo " shrikant: thx , for the sapot "
 
 # Day02
---- check_if_else.sh ----
+#--- check_if_else.sh ----
 
 #!/bin/bash 
 
@@ -44,7 +44,7 @@ fi
 # This is function call
 is_loyal "tom"
 
------ create_user.sh ------
+#----- create_user.sh ------
 
 #!/bin/bash
 
@@ -56,7 +56,7 @@ sudo useradd -m $username
 
 echo "Naw User added"
 
------- forloop.sh ------
+#------ forloop.sh ------
 #!/bin/bash
 
 #This is for and while loops
@@ -75,7 +75,7 @@ do
 
 done 
 
-------- variables.sh ------
+#------- variables.sh ------
 
 #!/bin/bash
 
@@ -100,7 +100,7 @@ echo "You entered $username"
 
 echo "The characters in $0 are: $1 $2"
 
--------- while_loop.sh ------
+#-------- while_loop.sh ------
 
 #!/bin/bash
 
@@ -115,7 +115,7 @@ done
 
 # Day03
 
----- deploy_django_app.sh --- 
+#---- deploy_django_app.sh --- 
 
 #!/bin/bash
 
@@ -169,7 +169,7 @@ fi
 
 echo "********** DEPLOYMENT DONE **********"
 
------- error_handle.sh ------
+#------ error_handle.sh ------
 
 #!/bin/bash
 
